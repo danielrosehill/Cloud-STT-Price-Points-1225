@@ -1,0 +1,6 @@
+provider,model,cost_per_compute_second,realtime_factor,estimated_cost_per_audio_minute,notes,source
+Fal,Wizper (Whisper v3),0.00125,250,0.00030,"250x realtime on H100; ~$0.50/1000 min stated",Artificial Analysis benchmark
+Replicate,Whisper Large v3,0.00125,50,0.00150,"Estimated 50x realtime; actual may vary",Estimate based on typical GPU performance
+Groq,Whisper Large v3,0.00020,164,0.00007,"164x realtime; $0.02/audio-hour stated ($0.00033/min)",Groq benchmark Dec 2024
+Baseten,Whisper (optimized),0.00020,1000,0.00001,"1000x+ realtime; 1hr in 3.6 sec",Baseten blog claim
+Fireworks,Whisper,0.00100,200,0.00030,"Fastest on Artificial Analysis benchmark",Fireworks blog

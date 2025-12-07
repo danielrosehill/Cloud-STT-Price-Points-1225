@@ -1,0 +1,7 @@
+provider,mode,token_type,price_per_1m_tokens,estimated_hourly_cost,notes
+Soniox,async (file),input_audio,1.50,0.10,1 hour audio = ~30000 input audio tokens
+Soniox,async (file),input_text,3.50,,Custom instructions or context
+Soniox,async (file),output_text,3.50,,Transcription and optionally translation
+Soniox,real-time (streaming),input_audio,2.00,0.12,1 hour audio = ~30000 input audio tokens
+Soniox,real-time (streaming),input_text,4.00,,Custom instructions or context
+Soniox,real-time (streaming),output_text,4.00,,Transcription and optionally translation

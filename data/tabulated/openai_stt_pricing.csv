@@ -1,0 +1,9 @@
+provider,model,token_type,input_price_per_1m_tokens,output_price_per_1m_tokens,estimated_cost_per_minute
+OpenAI,gpt-4o-mini-tts,text,0.60,,0.015
+OpenAI,gpt-4o-transcribe,text,2.50,10.00,0.006
+OpenAI,gpt-4o-transcribe-diarize,text,2.50,10.00,0.006
+OpenAI,gpt-4o-mini-transcribe,text,1.25,5.00,0.003
+OpenAI,gpt-4o-mini-tts,audio,,12.00,0.015
+OpenAI,gpt-4o-transcribe,audio,6.00,,0.006
+OpenAI,gpt-4o-transcribe-diarize,audio,6.00,,0.006
+OpenAI,gpt-4o-mini-transcribe,audio,3.00,,0.003

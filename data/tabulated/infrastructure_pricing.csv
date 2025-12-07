@@ -1,0 +1,2 @@
+provider,service_type,commitment_period,total_cost,monthly_cost,notes
+RunPod,GPU Rental,3 months,453.60,151.20,Minimal viable pod for STT workloads

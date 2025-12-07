@@ -1,0 +1,5 @@
+provider,service,model,volume_tier,price_per_minute,price_per_hour
+Google Cloud,Speech-to-Text V2 API,Standard,0-500000 minutes,0.016,0.96
+Google Cloud,Speech-to-Text V2 API,Standard,500000-1000000 minutes,0.010,0.60
+Google Cloud,Speech-to-Text V2 API,Standard,1000000-2000000 minutes,0.008,0.48
+Google Cloud,Speech-to-Text V2 API,Standard,2000000+ minutes,0.004,0.24

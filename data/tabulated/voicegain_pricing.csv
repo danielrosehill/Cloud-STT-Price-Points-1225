@@ -1,0 +1,5 @@
+provider,product,price_per_second,price_per_minute,price_per_hour
+Voicegain,STT - Offline - Basic,0.000025,0.0015,0.090
+Voicegain,STT - Offline - Enhanced,0.00005,0.0030,0.180
+Voicegain,STT - Realtime - Basic,0.00005,0.0030,0.180
+Voicegain,STT - Realtime - Enhanced/MRCP,0.00009,0.0054,0.324

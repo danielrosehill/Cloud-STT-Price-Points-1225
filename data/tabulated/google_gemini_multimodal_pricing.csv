@@ -1,0 +1,9 @@
+provider,model,model_id,input_type,input_price_per_1m_tokens,output_price_per_1m_tokens,notes
+Google,Gemini 2.5 Flash,gemini-2.5-flash,text/image/video,0.30,2.50,Hybrid reasoning model with 1M token context window
+Google,Gemini 2.5 Flash,gemini-2.5-flash,audio,1.00,2.50,Hybrid reasoning model with 1M token context window
+Google,Gemini 2.5 Flash Preview,gemini-2.5-flash-preview-09-2025,text/image/video,0.30,2.50,Best for large scale processing and agentic use cases
+Google,Gemini 2.5 Flash Preview,gemini-2.5-flash-preview-09-2025,audio,1.00,2.50,Best for large scale processing and agentic use cases
+Google,Gemini 2.5 Flash-Lite,gemini-2.5-flash-lite,text/image/video,0.10,0.40,Smallest and most cost effective model
+Google,Gemini 2.5 Flash-Lite,gemini-2.5-flash-lite,audio,0.30,0.40,Smallest and most cost effective model
+Google,Gemini 2.0 Flash,gemini-2.0-flash,text/image/video,0.10,0.40,Balanced multimodal model with 1M token context
+Google,Gemini 2.0 Flash,gemini-2.0-flash,audio,0.70,0.40,Balanced multimodal model with 1M token context

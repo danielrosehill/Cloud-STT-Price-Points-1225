@@ -1,0 +1,16 @@
+provider,model_or_tier,pricing_model,price_per_minute,monthly_cost_420hrs,3_month_cost,notes
+Groq,Whisper Large v3,Serverless (164x realtime),0.00007,1.76,5.29,164x realtime factor; near-instant transcription
+Baseten,Whisper (optimized),Serverless (1000x realtime),0.00001,0.25,0.76,Claimed 1000x realtime; verify independently
+Fal,Wizper (Whisper v3),Serverless (250x realtime),0.00030,7.56,22.68,250x realtime on H100
+Fireworks,Whisper,Serverless (200x realtime),0.00030,7.56,22.68,Fast inference; competitive pricing
+Voicegain,Offline Basic,API (per-second),0.0015,37.80,113.40,Most economical traditional API
+Soniox,Async (file),API (token-based),0.00167,42.00,126.00,Estimated ~$0.10/hour
+Replicate,Whisper Large v3,Serverless (est 50x realtime),0.00150,37.80,113.40,Estimate; actual speed may vary
+OpenAI,gpt-4o-mini-transcribe,API (token-based),0.003,75.60,226.80,Most cost-effective OpenAI option
+Voicegain,Offline Enhanced,API (per-second),0.003,75.60,226.80,Better accuracy
+Deepgram,Nova-3 Monolingual,API (per-minute),0.0043,108.36,325.08,Pay-as-you-go tier
+Deepgram,Whisper Large,API (per-minute),0.0048,120.96,362.88,Hosted Whisper model
+Deepgram,Nova-3 Multilingual,API (per-minute),0.0052,131.04,393.12,Pay-as-you-go tier
+OpenAI,gpt-4o-transcribe,API (token-based),0.006,151.20,453.60,Premium accuracy with diarization support
+RunPod,GPU Rental (minimal pod),Fixed Infrastructure,N/A,151.20,453.60,Fixed cost regardless of usage
+Google Cloud,STT V2 Standard,API (per-minute),0.016,403.20,1209.60,First tier (0-500k minutes)

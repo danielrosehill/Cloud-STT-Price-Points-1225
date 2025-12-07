@@ -1,0 +1,11 @@
+model,type,pay_as_you_go_per_min,growth_per_min,enterprise,notes
+Flux,model,0.0077,0.0065,Contact Sales,
+Nova-3 (Monolingual),model,0.0077,0.0065,Contact Sales,
+Nova-3 (Multilingual),model,0.0092,0.0078,Contact Sales,
+Nova-1 & 2,model,0.0058,0.0047,Contact Sales,
+Enhanced,model,0.0165,0.0136,Contact Sales,
+Base,model,0.0145,0.0105,Contact Sales,
+Custom,model,,,Contact Sales,Not available on PAYG/Growth
+Redaction,add-on,0.0020,0.0017,Contact Sales,
+Keyterm Prompting,add-on,0.0013,0.0012,Contact Sales,
+Speaker Diarization,add-on,0.0020,0.0017,Contact Sales,
