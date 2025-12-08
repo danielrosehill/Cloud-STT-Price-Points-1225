@@ -49,13 +49,20 @@ usage_patterns = {
 providers = {
     'Baseten*': {'price': 0.00001, 'type': 'Serverless', 'note': 'Claimed 1000x'},
     'Groq': {'price': 0.00007, 'type': 'Serverless', 'note': '164x realtime'},
+    'DeepInfra Turbo': {'price': 0.00020, 'type': 'Serverless', 'note': 'whisper-v3-turbo'},
     'Fal Wizper': {'price': 0.00030, 'type': 'Serverless', 'note': '250x realtime'},
-    'Fireworks': {'price': 0.00030, 'type': 'Serverless', 'note': '200x realtime'},
+    'DeepInfra Large': {'price': 0.00045, 'type': 'Serverless', 'note': 'whisper-v3'},
+    'Fireworks Turbo': {'price': 0.0009, 'type': 'Serverless', 'note': 'Whisper V3 Turbo'},
+    'DeepInfra Voxtral Mini': {'price': 0.001, 'type': 'Serverless', 'note': 'Voxtral-3B'},
+    'Fireworks Large': {'price': 0.0015, 'type': 'Serverless', 'note': 'Whisper V3 Large'},
     'Voicegain Basic': {'price': 0.0015, 'type': 'API', 'note': 'Offline tier'},
     'Replicate': {'price': 0.00150, 'type': 'Serverless', 'note': 'Est 50x'},
     'Soniox': {'price': 0.00167, 'type': 'API', 'note': 'Token-based'},
+    'DeepInfra Voxtral': {'price': 0.003, 'type': 'Serverless', 'note': 'Voxtral-24B'},
     'OpenAI Mini': {'price': 0.003, 'type': 'API', 'note': 'gpt-4o-mini'},
     'Voicegain Enhanced': {'price': 0.003, 'type': 'API', 'note': 'Better accuracy'},
+    'Fireworks Stream v1': {'price': 0.0032, 'type': 'Serverless', 'note': 'Streaming ASR'},
+    'Fireworks Stream v2': {'price': 0.0035, 'type': 'Serverless', 'note': 'Streaming ASR v2'},
     'Deepgram Nova-3': {'price': 0.0043, 'type': 'API', 'note': 'Monolingual'},
     'Deepgram Whisper': {'price': 0.0048, 'type': 'API', 'note': 'Hosted Whisper'},
     'OpenAI Full': {'price': 0.006, 'type': 'API', 'note': 'gpt-4o-transcribe'},
@@ -119,8 +126,8 @@ def generate_pattern_chart(pattern_id, save_dir='.'):
 
 def generate_user_profiles_chart(save_dir='.'):
     """Generate chart comparing all user profiles across selected providers."""
-    # Select key providers for comparison
-    selected_providers = ['Groq', 'Fal Wizper', 'Voicegain Basic', 'OpenAI Mini', 'Deepgram Nova-3', 'OpenAI Full']
+    # Select key providers for comparison (including new DeepInfra and Fireworks options)
+    selected_providers = ['Groq', 'DeepInfra Turbo', 'Fireworks Turbo', 'OpenAI Mini', 'Deepgram Nova-3', 'OpenAI Full']
 
     fig, ax = plt.subplots(figsize=(16, 9))
 
@@ -219,17 +226,20 @@ def generate_serverless_vs_api_comparison(save_dir='.'):
     # Select representative providers
     api_provider = ('OpenAI Mini', providers['OpenAI Mini'])
     serverless_provider = ('Groq', providers['Groq'])
+    deepinfra_provider = ('DeepInfra Turbo', providers['DeepInfra Turbo'])
 
     hours_range = np.array([3, 17, 26, 65, 97, 105, 143, 420])
 
     api_costs = [calculate_monthly_cost(api_provider[1]['price'], h) for h in hours_range]
     serverless_costs = [calculate_monthly_cost(serverless_provider[1]['price'], h) for h in hours_range]
+    deepinfra_costs = [calculate_monthly_cost(deepinfra_provider[1]['price'], h) for h in hours_range]
     runpod_costs = [RUNPOD_MONTHLY] * len(hours_range)
 
     fig, ax = plt.subplots(figsize=(12, 7))
 
     ax.plot(hours_range, api_costs, 'o-', color='#00d9ff', linewidth=2, markersize=8, label='OpenAI Mini (API)')
     ax.plot(hours_range, serverless_costs, 's-', color='#ffd93d', linewidth=2, markersize=8, label='Groq (Serverless)')
+    ax.plot(hours_range, deepinfra_costs, 'd-', color='#9b59b6', linewidth=2, markersize=8, label='DeepInfra Turbo')
     ax.plot(hours_range, runpod_costs, '^--', color='#ff6b6b', linewidth=2, markersize=8, label='RunPod (Fixed)')
 
     ax.set_xlabel('Monthly Usage (Hours)', fontsize=12, fontweight='bold')

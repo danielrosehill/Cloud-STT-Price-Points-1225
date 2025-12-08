@@ -1,13 +1,20 @@
 provider,model_or_tier,pricing_model,price_per_minute,monthly_cost_65hrs,3_month_cost,notes
-Groq,Whisper Large v3,Serverless (164x realtime),0.00007,0.27,0.82,164x realtime factor; near-instant transcription
 Baseten,Whisper (optimized),Serverless (1000x realtime),0.00001,0.04,0.12,Claimed 1000x realtime; verify independently
+Groq,Whisper Large v3,Serverless (164x realtime),0.00007,0.27,0.82,164x realtime factor; near-instant transcription
+DeepInfra,whisper-large-v3-turbo,Serverless (batch),0.00020,0.78,2.34,Fast turbo model
 Fal,Wizper (Whisper v3),Serverless (250x realtime),0.00030,1.17,3.51,250x realtime on H100
-Fireworks,Whisper,Serverless (200x realtime),0.00030,1.17,3.51,Fast inference; competitive pricing
+DeepInfra,whisper-large-v3,Serverless (batch),0.00045,1.76,5.27,Standard large model
+Fireworks,Whisper V3 Turbo,Serverless (batch),0.0009,3.51,10.53,Fast turbo variant
+DeepInfra,Voxtral-Mini-3B-2507,Serverless (batch),0.001,3.90,11.70,Mistral lightweight audio model
 Voicegain,Offline Basic,API (per-second),0.0015,5.85,17.55,Most economical traditional API
-Soniox,Async (file),API (token-based),0.00167,6.50,19.51,Estimated ~$0.10/hour
+Fireworks,Whisper V3 Large,Serverless (batch),0.0015,5.85,17.55,Standard large model
 Replicate,Whisper Large v3,Serverless (est 50x realtime),0.00150,5.85,17.55,Estimate; actual speed may vary
+Soniox,Async (file),API (token-based),0.00167,6.50,19.51,Estimated ~$0.10/hour
 OpenAI,gpt-4o-mini-transcribe,API (token-based),0.003,11.70,35.10,Most cost-effective OpenAI option
 Voicegain,Offline Enhanced,API (per-second),0.003,11.70,35.10,Better accuracy
+DeepInfra,Voxtral-Small-24B-2507,Serverless (batch),0.003,11.70,35.10,Mistral full-size audio model
+Fireworks,Streaming ASR v1,Serverless (streaming),0.0032,12.48,37.44,Real-time streaming transcription
+Fireworks,Streaming ASR v2,Serverless (streaming),0.0035,13.65,40.95,Improved streaming v2
 Deepgram,Nova-3 Monolingual,API (per-minute),0.0043,16.77,50.31,Pay-as-you-go tier
 Deepgram,Whisper Large,API (per-minute),0.0048,18.72,56.16,Hosted Whisper model
 Deepgram,Nova-3 Multilingual,API (per-minute),0.0052,20.28,60.84,Pay-as-you-go tier

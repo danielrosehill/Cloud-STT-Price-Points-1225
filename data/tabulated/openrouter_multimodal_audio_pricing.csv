@@ -1,0 +1,10 @@
+provider,model,model_id,input_type,input_price_per_1m_tokens,output_price_per_1m_tokens,notes
+OpenRouter/Google,Gemini 3 Pro Preview,google/gemini-3-pro-preview,audio,2.00,12.00,Via OpenRouter
+OpenRouter/Mistral,Voxtral Small 24B,mistralai/voxtral-small-24b-2507,audio,0.10,0.30,Via OpenRouter
+OpenRouter/Google,Gemini 2.5 Flash Preview,google/gemini-2.5-flash-preview-09-2025,audio,0.30,2.50,Via OpenRouter
+OpenRouter/Google,Gemini 2.5 Flash Lite Preview,google/gemini-2.5-flash-lite-preview-09-2025,audio,0.10,0.40,Via OpenRouter
+OpenRouter/OpenAI,GPT-4o Audio Preview,openai/gpt-4o-audio-preview,text,2.50,10.00,Text pricing via OpenRouter
+OpenRouter/OpenAI,GPT-4o Audio Preview,openai/gpt-4o-audio-preview,audio,40.00,10.00,Audio input pricing via OpenRouter
+OpenRouter/Google,Gemini 2.5 Flash Lite,google/gemini-2.5-flash-lite,audio,0.10,0.40,Via OpenRouter
+OpenRouter/Google,Gemini 2.5 Flash,google/gemini-2.5-flash,text/image/video,0.30,2.50,Via OpenRouter
+OpenRouter/Google,Gemini 2.5 Flash,google/gemini-2.5-flash,audio,1.00,2.50,Via OpenRouter - additional audio input cost

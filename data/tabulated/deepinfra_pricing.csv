@@ -1,0 +1,5 @@
+provider,model,price_per_minute_usd,type,notes
+DeepInfra,Voxtral-Small-24B-2507,0.00300,batch,mistralai
+DeepInfra,Voxtral-Mini-3B-2507,0.00100,batch,mistralai
+DeepInfra,whisper-large-v3-turbo,0.00020,batch,openai
+DeepInfra,whisper-large-v3,0.00045,batch,openai

@@ -1,0 +1,5 @@
+provider,model,price_per_minute_usd,type,notes
+Fireworks AI,Streaming ASR v1,0.0032,streaming,
+Fireworks AI,Streaming ASR v2,0.0035,streaming,
+Fireworks AI,Whisper V3 Large,0.0015,batch,
+Fireworks AI,Whisper V3 Turbo,0.0009,batch,
